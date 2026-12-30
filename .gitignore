@@ -1,0 +1,9 @@
+# Private data must never be committed
+*.csv
+*.xlsx
+*.docx
+private_data/
+
+.ipynb_checkpoints/
+__pycache__/
+.idea/
